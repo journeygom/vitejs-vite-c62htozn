@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0a0a0f;
+  color: white;
+}
+
+:root {
+  --background: #0a0a0f;
+  --surface: #1a1a2e;
+  --surface-elevated: #16213e;
+  --input: #0f1729;
+  --border: #2a3a5a;
+  --primary: #ff0080;
+  --secondary: #0080ff;
+  --accent: #00d4ff;
+  --foreground: #ffffff;
+  --muted-foreground: #a0aec0;
+}
+
+.bg-background {
+  @apply bg-[#0a0a0f];
+}
+
+.bg-surface {
+  @apply bg-[#1a1a2e];
+}
+
+.bg-surface-elevated {
+  @apply bg-[#16213e];
+}
+
+.bg-input {
+  @apply bg-[#0f1729];
+}
+
+.bg-muted {
+  @apply bg-[#2a3a5a];
+}
+
+.text-foreground {
+  @apply text-white;
+}
+
+.text-muted-foreground {
+  @apply text-[#a0aec0];
+}
+
+.border-border {
+  @apply border-[#2a3a5a];
+}
+
+.border-primary {
+  @apply border-[#ff0080];
+}
+
+.focus\:border-primary:focus {
+  @apply border-[#ff0080];
+}
+
+.hover\:text-foreground:hover {
+  @apply text-white;
+}
+
+/* 네온 효과 */
+.neon-text {
+  text-shadow: 0 0 10px rgba(255, 0, 128, 0.8), 0 0 20px rgba(255, 0, 128, 0.5);
+}
+.neon-glow {
+  box-shadow: 0 0 20px rgba(255, 0, 128, 0.5), 0 0 40px rgba(255, 0, 128, 0.3);
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(255, 0, 128, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(255, 0, 128, 0.8), 0 0 50px rgba(255, 0, 128, 0.5);
+  }
+}
